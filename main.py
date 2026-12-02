@@ -28,3 +28,8 @@ for c in range(quantidade_participantes):
     print(f'[{c + 1}] - {lista_participantes[c]}')
 print()
 print(f'Total de participantes: {len(lista_participantes)}')
+print()
+
+# INFORMAÇÕES DE MÊS E ANO
+mes_referente = input('Mês de referência: ')
+ano_referente = int(input('Ano de referência: '))
