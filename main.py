@@ -33,3 +33,16 @@ print()
 # INFORMAÇÕES DE MÊS E ANO
 mes_referente = input('Mês de referência: ')
 ano_referente = int(input('Ano de referência: '))
+print()
+
+# CADASTRO DE DESPESAS
+descricao_despesa = input('Despesa: ')
+local_despesa = input('Local: ')
+valor_despesa = float(input('Valor: R$ '))
+
+despesa ={
+    'descricao' : descricao_despesa,
+    'local' : local_despesa,
+    'valor' : valor_despesa
+}
+
